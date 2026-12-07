@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6e7ea"/><stop offset="1" stop-color="#c9cbd0"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="560" fill="url(#g)"/>
+  <circle cx="280" cy="215" r="92" fill="#a9acb3"/>
+  <path d="M90 560 C 100 400 190 335 280 335 S 460 400 470 560Z" fill="#a9acb3"/>
+  <text x="280" y="236" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="64" font-weight="600" fill="#ffffff">HB</text>
+</svg>

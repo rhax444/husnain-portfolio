@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sun" cx="0.08" cy="0.06" r="0.55">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.08" stop-color="#e9e9e9"/>
+      <stop offset="0.35" stop-color="#9a9a9a"/>
+      <stop offset="1" stop-color="#5c5c5c"/>
+    </radialGradient>
+    <linearGradient id="d1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfcfcf"/><stop offset="1" stop-color="#5a5a5a"/>
+    </linearGradient>
+    <linearGradient id="d2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a8a8a8"/><stop offset="0.6" stop-color="#4a4a4a"/><stop offset="1" stop-color="#2e2e2e"/>
+    </linearGradient>
+    <linearGradient id="d3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6e6e6e"/><stop offset="1" stop-color="#1d1d1d"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9 0.05" numOctaves="3" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.28"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sun)"/>
+  <g filter="url(#grain)">
+    <path d="M0 560 C 220 470 420 470 640 560 S 1100 640 1600 520 L1600 1000 L0 1000Z" fill="url(#d1)"/>
+    <path d="M0 640 C 260 540 520 600 760 700 S 1220 760 1600 640 L1600 1000 L0 1000Z" fill="url(#d2)"/>
+    <path d="M0 780 C 300 720 640 760 900 830 S 1350 860 1600 790 L1600 1000 L0 1000Z" fill="url(#d3)"/>
+  </g>
+</svg>
